@@ -1,0 +1,150 @@
+Backend development is the part of web development that focuses on everything behind the scenes — the logic, data, servers, and databases that power an application.
+I like to think of it like a restaurant , the frontend is the the dining area where all the customers see and the backend is the chef whipping up the meals and attending to others , while APIS are the waiters who take orders from the front to the back 
+
+The front end development refers to everything the user sees and interacts with in a webpage . It includes things like clickable buttons, different text sizes , width , color , animations, layouts and many more 
+
+Three backend languages include 
+Node js 
+Python
+PHP
+
+
+3: A server is a computer (physical or cloud-based) that is responsible for running backend language (JavaScript, PHP),stores and manages data, listens for requests from users and sends responses back.
+ It runs all the backend logic, such as authentication, validation, and handling business rules.
+It connects to the database to store, retrieve, update, or delete information whenever the application needs it.
+It protects the application by enforcing security measures like authentication, authorization, and data validation.
+It provides API endpoints that allow the frontend or other applications to communicate with the backend and access data.
+
+
+An API (Application Programming Interface) is a set of rules that allows two software applications to communicate with each other.
+It is the “middleman” that carries requests from one system and delivers responses back. 
+It receives requests from the frontend.
+It sends those requests to the backend/server for processing.
+It returns the results back to the frontend, usually in JSON format.
+It creates a structured, safe way for systems to talk to each other.
+
+A database is a structured place where an application stores, organizes, and manages data so it can be used later.
+A database stores an application's data permanently so nothing is lost when the server restarts, while also keeping the information organized, easy to access, and always available for the backend to retrieve whenever needed.
+
+
+SQL uses structured tables with rows and columns.
+NoSQL uses flexible formats like documents, key-value pairs, or graphs.
+SQL requires a fixed schema (you must define the structure before storing data).
+NoSQL is schema-less, allowing data to be stored without a predefined
+
+A backend framework is a collection of tools, libraries, and pre-built structures that help developers build server-side applications faster and more efficiently by handling common tasks like routing, authentication, and database connections.
+ Example of a backend framework includes Express Js 
+
+
+HTTP (HyperText Transfer Protocol) is the standard protocol that allows communication between a client (like a web browser) and a server (where your website or app lives).
+It is important because It enables communication between frontend and backend – Every time you visit a website, click a button, or submit a form, HTTP carries the request to the server and brings back the response. It is the foundation for APIs and web apps – Most APIs use HTTP to let frontends interact with backend servers.
+
+Building and maintaining server-side logic
+Managing databases and data storage 
+
+
+CRUD simply stands for Create Read Update Delete 
+
+Create simply means add new data to the database 
+
+Read means to retrieve or view existing data on the database 
+
+Update means to modify or make adjustments to the exiting data on the database
+
+Delete means to remove data from the database 
+
+
+Authentication is the process of verifying the identity of a user or system before allowing access to an application or its data.
+
+It is important because  it ensures that only legitimate users can access sensitive data or perform actions.
+
+GET Request:
+A GET request is used to retrieve or read data from the server. When you use GET, any data you send is usually included in the URL, so it’s visible. GET requests are mainly for fetching information and don’t change anything on the server.
+
+Post Requests 
+A POST request is used to send or submit data to the server. The data is included in the request body (not visible in the URL), and it usually changes something on the server, like creating or updating records.
+
+
+
+Section B
+
+1)A variable in JavaScript is a container used to store data or values that can be used and changed in your program.
+
+2)
+* var
+* let
+* const
+
+3)Let allows you to reassign or change the value later.
+const does not allow reassignment — once you give it a value, you cannot change it.
+
+4) 
+String
+Number
+Boolean
+Undefined
+Null
+BigInt
+Symbol
+
+5)True
+
+
+6) A JavaScript array is actually of type "object".
+
+7)”Good night”
+
+8)42
+
+9)String 
+
+10) undefined
+* A variable that has been declared but not assigned a value.
+* JavaScript automatically gives it undefined.
+
+null
+* A value that represents empty, nothing, or intentional absence of value.
+* You manually set something to null.
+
+
+Section c
+ 
+
+1)let firstname = "Akpofure";
+
+
+
+2)let firstMonth = 23;
+let lastMonth = 42;
+
+console.log(firstMonth + lastMonth);
+
+3)Let Student ={
+ name:“Akpofure”,
+age: 25
+department:”backend engineering”
+}
+
+4)const greet = () => "hello world";
+
+5) const even = (number) => {
+  if (number % 2 === 0) {
+    return "Even";
+  } else {
+    return "Odd";
+  }
+};
+ 
+6) const colors = ["red", "blue", "green", "yellow", "purple"];
+
+console.log(colors[0]); 
+
+
+7) const square = (num) => {
+  return num * num;
+};
+
+8) let value = "42";
+
+let numberValue = Number(value);
+console.log(numberValue);
